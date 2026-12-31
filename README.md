@@ -77,3 +77,7 @@ In `config.json`:
 - `buildModel` / `planModel`: which model plans and which one builds.
 - `stageTimeoutMinutes`: how long a single stage may run before it is stopped.
 - `allowedTools` (build) and `planAllowedTools` (plan): add a `Bash(...)` rule to `allowedTools` if a project needs a tool that isn't allowed yet. Keep the plan list shell-free.
+
+## License
+
+MIT, see [LICENSE](LICENSE).
